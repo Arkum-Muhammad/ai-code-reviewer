@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>AI Code Reviewer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Correct CSS link -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-brand">AI Code Reviewer</div>
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Docs</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="nav-btn">Login</button>
+      <button class="nav-btn">Sign Up</button>
+    </div>
+  </nav>
+
+  <!-- Main Container -->
+  <div class="container">
+    <h1>Paste your code below</h1>
+
+    <textarea id="codeInput" placeholder="Paste your code here..."></textarea>
+    <button id="reviewBtn">Review Code</button>
+
+    <div class="section">
+      <h2>Review</h2>
+      <pre id="reviewOutput"></pre>
+    </div>
+
+    <div id="errorBox" class="error hidden"></div>
+  </div>
+
+  <!-- Correct JS link -->
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
